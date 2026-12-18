@@ -1,0 +1,132 @@
+.pair,
+.table-grid {
+  display: flex;
+  gap: 0.65rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0.75rem 0 1rem;
+}
+.pair > * {
+  min-width: 0;
+  flex: 1 1 100px;
+}
+.pair button {
+  flex: 0 1 auto;
+}
+.table-grid button,
+.panel form button:not(.primary),
+.ticket button,
+.print-btn {
+  padding: 0.7rem 0.9rem;
+  border-radius: 0.6rem;
+  background: #fff0e7;
+  color: #8a331e;
+  font-weight: 650;
+}
+.table-grid .selected {
+  background: #242424;
+  color: white;
+}
+.table-grid small {
+  display: block;
+}
+.dashboard h1 {
+  font-family: "Playfair Display", Georgia, serif;
+}
+.chips + .panel,
+.chips + .manage-grid,
+.chips + .tickets {
+  margin-top: 1rem;
+}
+fieldset {
+  min-width: 0;
+  border: 1px solid #e4ded6;
+  border-radius: 0.7rem;
+  padding: 0.75rem;
+}
+label {
+  display: block;
+}
+label input[type="checkbox"],
+label input[type="radio"] {
+  width: auto;
+  box-shadow: none;
+}
+.panel label {
+  font-weight: 550;
+}
+.panel details {
+  margin: 0.6rem 0;
+}
+.panel summary {
+  cursor: pointer;
+  color: #88412c;
+}
+.dashboard .receipt {
+  background: #fffaf3;
+  border: 1px solid #ece2d3;
+  border-radius: 0.65rem;
+  padding: 1rem;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #ce502e;
+  outline-offset: 3px;
+}
+@media (max-width: 700px) {
+  .shell aside > .text-btn {
+    display: block;
+    position: absolute;
+    top: 0.65rem;
+    right: 0.5rem;
+  }
+  .panel,
+  .dashboard {
+    min-width: 0;
+  }
+  .line {
+    flex-wrap: wrap;
+  }
+  .line span {
+    overflow-wrap: anywhere;
+  }
+}
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  .printing,
+  .printing *,
+  .qr.receipt,
+  .qr.receipt * {
+    visibility: visible !important;
+  }
+  .printing,
+  .qr.receipt {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1cm !important;
+  }
+  .printing button,
+  .qr.receipt button,
+  .qr.receipt a {
+    display: none !important;
+  }
+  aside,
+  .cartbar,
+  .modal-backdrop {
+    display: none !important;
+  }
+}
+.receipt-heading { margin-bottom: 0.5rem; }
+.receipt-heading h2 { margin: 0 0 0.25rem; }
+.receipt-heading address { margin-bottom: 0.75rem; font-style: normal; white-space: pre-line; overflow-wrap: anywhere; }
+.shift-actions {display:flex;flex-wrap:wrap;gap:12px}
+.shift-actions a {display:flex;align-items:center;gap:18px;padding:10px 14px;background:#f8f5ed;color:#171717;border-radius:8px}
+.shift-actions b {color:#a5361d}

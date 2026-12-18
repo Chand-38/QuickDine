@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.env
+*.log
+*.pem
+*.key
+docs/*.docx
+docs/*.pdf
+docs/screenshots/
+DEVELOPMENT_PROGRESS.md
+coverage/
